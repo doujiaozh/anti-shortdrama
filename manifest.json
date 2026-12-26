@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "反短剧成瘾助手",
+  "version": "0.1.0",
+  "description": "在短视频/短剧站点强制暂停、统计时长、拦截无限滚动",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "*://*.douyin.com/*",
+    "*://*.kuaishou.com/*",
+    "*://*.hongguo.com/*",
+    "*://*.bilibili.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.douyin.com/*",
+        "*://*.kuaishou.com/*",
+        "*://*.hongguo.com/*",
+        "*://*.bilibili.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "反短剧成瘾助手"
+  }
+}

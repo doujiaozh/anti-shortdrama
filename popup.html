@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang=zh-CN>
+<head>
+  <meta charset=utf-8 />
+  <style>
+    body { width: 260px; padding: 14px; font-family: system-ui, sans-serif; }
+    h3 { margin: 0 0 10px; font-size: 16px; }
+    .row { display: flex; justify-content: space-between; align-items: center; margin: 10px 0; }
+    input[type=number] { width: 70px; padding: 4px; }
+    button { width: 100%; padding: 8px; margin-top: 8px; cursor: pointer; }
+    .hint { color: #666; font-size: 12px; line-height: 1.4; }
+  </style>
+</head>
+<body>
+  <h3>反短剧成瘾助手</h3>
+  <div class=row>
+    <span>启用</span>
+    <input id=enabled type=checkbox />
+  </div>
+  <div class=row>
+    <span>每日限额（分钟）</span>
+    <input id=limit type=number min=5 max=240 />
+  </div>
+  <div class=row>
+    <span>今日已看</span>
+    <b id=used>0 分钟</b>
+  </div>
+  <button id=save>保存</button>
+  <p class=hint>修改后需刷新短剧页面生效。当前默认覆盖抖音、快手、红果、B站；可在 manifest.json 增删站点。</p>
+  <script src=popup.js></script>
+</body>
+</html>
