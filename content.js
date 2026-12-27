@@ -1,3 +1,4 @@
+/* Copyright (c) 2026 doujiaozh - Apache-2.0 - see LICENSE and NOTICE */
 (() => {
   const D = 30, K = `antiShortDrama`;
   let c = { limitMin: D, enabled: true, usedSec: 0, date: today(), snoozeUntil: 0 };

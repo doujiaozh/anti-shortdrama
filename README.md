@@ -1,3 +1,7 @@
+> 作者：doujiaozh  
+> 仓库：https://github.com/doujiaozh/anti-shortdrama  
+> 许可：Apache-2.0（见 LICENSE 与 NOTICE）
+
 # 反短剧成瘾助手
 
 Chrome/Edge 扩展：短剧/短视频播放计时、每日限额强制暂停、连续快速滑动确认。

@@ -1,3 +1,4 @@
+/* Copyright (c) 2026 doujiaozh - Apache-2.0 - see LICENSE and NOTICE */
 const KEY = `antiShortDrama`;
 
 function today() {
